@@ -24,6 +24,12 @@
             <td>Gabriel José</td>
             <td>Tap iniciada.</td>
         </tr>
+<tr>
+            <td>1.1</td>
+            <td>10/05/2026</td>
+            <td>Gabriel José</td>
+            <td>Pequenas Reduções de Escopo.</td>
+        </tr>
     </tbody>
 </table>
 
@@ -113,7 +119,6 @@
 
 <h3>Entregáveis</h3>
 <ul>
-    <li>Protótipo inicial da interface do portfólio.</li>
     <li>Estrutura base do site usando HTML e CSS com projetos cadastrados.</li>
     <li>Seção de habilidades.</li>
     <li>Seção de projetos.</li>
@@ -135,10 +140,6 @@
         <tr>
             <td>Aprovação da documentação do projeto.</td>
             <td>14/05/2026</td>
-        </tr>
-        <tr>
-            <td>Protótipo do Projeto.</td>
-            <td>17/05/2026</td>
         </tr>
         <tr>
             <td>Criação da página principal</td>

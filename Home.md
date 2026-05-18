@@ -24,11 +24,17 @@
             <td>Gabriel José</td>
             <td>Tap iniciada.</td>
         </tr>
-<tr>
+        <tr>
             <td>1.1</td>
             <td>10/05/2026</td>
             <td>Gabriel José</td>
             <td>Pequenas Reduções de Escopo.</td>
+        </tr>
+        <tr>
+            <td>2.0</td>
+            <td>18/05/2026</td>
+            <td>Gabriel José</td>
+            <td>Reestruturação final das datas de entrega.</td>
         </tr>
     </tbody>
 </table>
@@ -143,7 +149,7 @@
         </tr>
         <tr>
             <td>Criação da página principal</td>
-            <td>22/05/2026</td>
+            <td>18/05/2026</td>
         </tr>
     </tbody>
 </table>
